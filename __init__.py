@@ -1,3 +1,23 @@
+# -*- coding: utf-8 -*-
+# Copyright (C) 2026 Jason Karos
+# License: GNU AGPL, version 3 or later; http://www.gnu.org/licenses/agpl.html
+
+"""
+Anki add-on that allows teachers to view performance metrics for shared decks.
+
+Modules:
+ - __init__.py:        Initializes the add-on, sets up the menu action to open the 
+                       metrics panel, handles recursive reloading logic, and defines 
+                       the `addon_reloader_before` function for cleanup during reloads.
+ - stats_provider.py:  Contains the `DeckStatsProvider` class, responsible for querying 
+                       Anki's collection and review logs database to calculate deck 
+                       metrics (such as average review times and button split percentages).
+ - ui_window.py:       Defines the `DataPanelWindow` class, a QDialog that serves as the main window for the addon.
+ - ui_components.py:   Contains the `DeckMetricsPanel` class, a custom QWidget that 
+                       displays deck performance metrics (such as card lapse breakdowns 
+                       and repetition history) inside a structured QTableWidget layout.
+"""
+
 from aqt import mw
 from aqt.qt import *
 

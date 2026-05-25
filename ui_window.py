@@ -30,3 +30,4 @@ class DataPanelController:
         self.window.raise_()
         self.window.activateWindow()
         self.window.refresh()
+    
